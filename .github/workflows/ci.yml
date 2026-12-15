@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  test-core-zero-dep:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install core package (zero dependencies)
+        run: pip install --no-deps .
+      - name: Run core unittest suite
+        run: python -m unittest discover -s tests -v
+
+  test-arrow:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package with [arrow,dev] extras
+        run: pip install ".[arrow,dev]"
+      - name: Run full pytest suite with pyarrow
+        run: pytest -v
+      - name: Verify bundled SHA256SUMS
+        run: (cd src/face_proportions_stats/data/arrow && sha256sum -c SHA256SUMS.txt)

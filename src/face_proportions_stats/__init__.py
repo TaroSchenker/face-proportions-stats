@@ -1,5 +1,21 @@
-"""Zero-dependency facial proportion geometry, style guides, and reference dataset library."""
+"""Facial proportion geometry, style guides, reference dataset, and Apache Arrow/Parquet I/O."""
 
+from .arrow_io import (
+    DATASET_FILESTEMS,
+    DATASET_NAMES,
+    compute_proportions_arrow,
+    export_all_datasets,
+    get_arrow_schema,
+    load_bundled_feather,
+    load_bundled_parquet,
+    read_arrow_stream,
+    read_feather,
+    read_parquet,
+    to_arrow_table,
+    write_arrow_stream,
+    write_feather,
+    write_parquet,
+)
 from .client import API_BASE, ApiError, fetch_face_shape_stats, fetch_face_shape_styles
 from .dataset import (
     DATASET_DOI,
@@ -32,7 +48,9 @@ __all__ = [
     "ApiError",
     "CATEGORIES",
     "DATASET_DOI",
+    "DATASET_FILESTEMS",
     "DATASET_LICENSE",
+    "DATASET_NAMES",
     "DATASET_SOURCE_URL",
     "FaceShapeStat",
     "SHAPES",
@@ -41,19 +59,31 @@ __all__ = [
     "bilateral_symmetry_index",
     "classify_answers",
     "compute_proportions",
+    "compute_proportions_arrow",
     "dataset_metadata",
     "dataset_summary",
+    "export_all_datasets",
     "facial_thirds",
     "fetch_face_shape_stats",
     "fetch_face_shape_styles",
+    "get_arrow_schema",
     "get_shape_stat",
     "get_style_guide",
     "list_shapes",
+    "load_bundled_feather",
+    "load_bundled_parquet",
     "load_face_shape_stats",
     "load_symmetry_bands",
     "lookup_symmetry_band",
     "normalize_category",
     "normalize_shape",
     "questions",
+    "read_arrow_stream",
+    "read_feather",
+    "read_parquet",
+    "to_arrow_table",
+    "write_arrow_stream",
+    "write_feather",
+    "write_parquet",
 ]
-__version__ = "1.0.0"
+__version__ = "1.1.0"

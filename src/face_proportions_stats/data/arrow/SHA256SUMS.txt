@@ -1,0 +1,8 @@
+3bcb2a090d2566f5e2835eddceea7d9cd98d17cc08818e132d29641ad362dddc  face-shape-statistics-2026-08-01-to-2026-10-31-v1.parquet
+3fe71c7cd788582bc17f05988b07e7ce2e256352ff691992e63836e10290d1e1  face-shape-classification-paths-v1.feather
+4275c77819baffd841d4d030833e53feb3037fbff2aac0f7c90ac3f0b10284f0  symmetry-score-bands-2026-08-01-to-2026-10-31-v1.parquet
+4dae09d0c2f16e6d50f6e9d0b1b07db68da2a133b1d8ef4073521ec45f605ea5  face-shape-monthly-2026-08-01-to-2026-10-31-v1.feather
+7ed04ba4c0dab43e5a698fbf01e0d9bd0cc009e76563c9a5d3dfd951099abb2a  face-shape-statistics-2026-08-01-to-2026-10-31-v1.feather
+ddbe6143ef28ee1b6db56607952c16aacd3a675aea865b01872261cfe65653ff  symmetry-score-bands-2026-08-01-to-2026-10-31-v1.feather
+fcb09acfb28778ad69290cb3034c80178a30cb10eb83c3ac4bc6c978e88ef4d6  face-shape-monthly-2026-08-01-to-2026-10-31-v1.parquet
+ffe45ca31cc0137940a7416be076cc92f8b1b027a222375cbd8530a754d00168  face-shape-classification-paths-v1.parquet

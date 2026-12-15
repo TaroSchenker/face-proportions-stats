@@ -8,6 +8,7 @@ import sys
 from typing import Any, List, Optional, Tuple
 
 from . import __version__
+from .arrow_io import DATASET_NAMES, export_all_datasets
 from .client import ApiError, fetch_face_shape_stats, fetch_face_shape_styles
 from .dataset import (
     dataset_metadata,
@@ -183,6 +184,35 @@ def build_parser() -> argparse.ArgumentParser:
         help="Look up empirical symmetry band & cumulative percentiles for a 0-100 score",
     )
     p_dataset.add_argument("--json", action="store_true", dest="as_json", help="Output JSON")
+
+    p_arrow = sub.add_parser(
+        "export-arrow",
+        help="Export bundled datasets as Apache Parquet and/or Arrow IPC (Feather) files (requires pyarrow).",
+    )
+    p_arrow.add_argument(
+        "--output-dir",
+        required=True,
+        help="Destination directory for .parquet/.feather files and SHA256SUMS.txt",
+    )
+    p_arrow.add_argument(
+        "--dataset",
+        choices=["all", *DATASET_NAMES],
+        default="all",
+        help="Dataset table to export (default: all)",
+    )
+    p_arrow.add_argument(
+        "--format",
+        choices=["parquet", "feather", "both"],
+        default="both",
+        help="Output format(s) (default: both)",
+    )
+    p_arrow.add_argument(
+        "--compression",
+        choices=["zstd", "lz4", "uncompressed"],
+        default="zstd",
+        help="Compression codec (default: zstd)",
+    )
+    p_arrow.add_argument("--json", action="store_true", dest="as_json", help="Output JSON manifest")
 
     return parser
 
@@ -380,7 +410,25 @@ def main(argv: Optional[List[str]] = None) -> int:
                     )
             return 0
 
-    except (ValueError, ApiError) as exc:
+        if args.command == "export-arrow":
+            selected = None if args.dataset == "all" else [args.dataset]
+            fmts = ("parquet", "feather") if args.format == "both" else (args.format,)
+            manifest = export_all_datasets(
+                args.output_dir,
+                datasets=selected,
+                formats=fmts,
+                compression=args.compression,
+            )
+            if args.as_json:
+                _dump_json(manifest)
+            else:
+                for ds_name, info in manifest.items():
+                    print(f"{ds_name} ({info['rows']} rows):")
+                    for fmt, meta_f in info["files"].items():
+                        print(f"  [{fmt}] {meta_f['filename']} ({meta_f['bytes']} bytes)")
+            return 0
+
+    except (ValueError, ApiError, ImportError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1
 

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "face-proportions-stats"
-version = "1.0.0"
-description = "Zero-dependency Python library and CLI for deterministic facial proportion geometry, face-shape style guides, and The Face Report 2.05M-analysis reference dataset."
+version = "1.1.0"
+description = "Pure-Python library and CLI for deterministic facial proportion geometry, face-shape style guides, and The Face Report 2.05M-analysis reference dataset with optional Apache Arrow/Parquet support."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE", "NOTICE"]
@@ -20,6 +20,10 @@ keywords = [
   "geometry",
   "statistics",
   "dataset",
+  "apache-arrow",
+  "parquet",
+  "feather",
+  "pyarrow",
   "eyewear",
   "hairstyles",
   "cli",
@@ -39,9 +43,14 @@ classifiers = [
   "Topic :: Utilities",
 ]
 
+[project.optional-dependencies]
+arrow = ["pyarrow>=12.0"]
+dev = ["pytest>=7.0", "pyarrow>=12.0"]
+
 [project.urls]
 Homepage = "https://thefacereport.com/"
-Documentation = "https://thefacereport.com/developers"
+Documentation = "https://docs.thefacereport.com/"
+"Developer API" = "https://thefacereport.com/developers"
 Repository = "https://github.com/TaroSchenker/face-proportions-stats"
 
 [project.scripts]
@@ -51,4 +60,10 @@ face-proportions = "face_proportions_stats.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-face_proportions_stats = ["data/*.json", "data/*.csv"]
+face_proportions_stats = [
+  "data/*.json",
+  "data/*.csv",
+  "data/arrow/*.parquet",
+  "data/arrow/*.feather",
+  "data/arrow/SHA256SUMS.txt",
+]
