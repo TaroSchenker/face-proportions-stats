@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-proportions-stats"
+version = "1.0.0"
+description = "Zero-dependency Python library and CLI for deterministic facial proportion geometry, face-shape style guides, and The Face Report 2.05M-analysis reference dataset."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.9"
+dependencies = []
+authors = [
+  {name = "The Face Report", email = "contact@thefacereport.com"}
+]
+keywords = [
+  "face-shape",
+  "facial-proportions",
+  "geometry",
+  "statistics",
+  "dataset",
+  "eyewear",
+  "hairstyles",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://thefacereport.com/"
+Documentation = "https://thefacereport.com/developers"
+Repository = "https://github.com/TaroSchenker/face-proportions-stats"
+
+[project.scripts]
+face-proportions = "face_proportions_stats.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+face_proportions_stats = ["data/*.json", "data/*.csv"]

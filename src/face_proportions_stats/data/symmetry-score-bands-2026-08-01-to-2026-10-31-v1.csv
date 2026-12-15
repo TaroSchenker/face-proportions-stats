@@ -1,0 +1,8 @@
+period_start_utc,period_end_utc,symmetry_score_band,analyses,share_percent,base_analyses_with_stored_symmetry_count,engine_version,extracted_utc
+2026-08-01,2026-10-31,Below 50,268260,13.3,2015960,2026-07-22-symmetry-v3-face-shape-v2,2026-11-12
+2026-08-01,2026-10-31,50 to 59,157349,7.8,2015960,2026-07-22-symmetry-v3-face-shape-v2,2026-11-12
+2026-08-01,2026-10-31,60 to 69,273769,13.6,2015960,2026-07-22-symmetry-v3-face-shape-v2,2026-11-12
+2026-08-01,2026-10-31,70 to 79,467439,23.2,2015960,2026-07-22-symmetry-v3-face-shape-v2,2026-11-12
+2026-08-01,2026-10-31,80 to 89,650936,32.3,2015960,2026-07-22-symmetry-v3-face-shape-v2,2026-11-12
+2026-08-01,2026-10-31,90 to 94,189333,9.4,2015960,2026-07-22-symmetry-v3-face-shape-v2,2026-11-12
+2026-08-01,2026-10-31,95 to 100,8874,0.4,2015960,2026-07-22-symmetry-v3-face-shape-v2,2026-11-12

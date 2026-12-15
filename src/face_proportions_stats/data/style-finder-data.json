@@ -1,0 +1,833 @@
+{
+  "version": "1.0.0",
+  "shapeOrder": [
+    "oval",
+    "round",
+    "square",
+    "heart",
+    "diamond",
+    "oblong"
+  ],
+  "questions": [
+    {
+      "key": "face_length",
+      "title": "How long is the face compared with its width at the cheekbones?",
+      "options": [
+        "About as long as it is wide",
+        "A little longer than wide",
+        "Clearly longer than wide"
+      ]
+    },
+    {
+      "key": "forehead",
+      "title": "How wide is the forehead compared with the cheekbones?",
+      "options": [
+        "Narrower than the cheekbones",
+        "Slightly narrower, close to the same",
+        "As wide as the cheekbones, or wider"
+      ]
+    },
+    {
+      "key": "jaw_width",
+      "title": "How wide is the jaw compared with the cheekbones?",
+      "options": [
+        "Nearly as wide as the cheekbones",
+        "Somewhat narrower",
+        "Much narrower, tapering to the chin"
+      ]
+    },
+    {
+      "key": "jawline",
+      "title": "What is the jawline like at its corners?",
+      "options": [
+        "Rounded, no clear corner",
+        "In between",
+        "Angular, with a defined corner"
+      ]
+    }
+  ],
+  "outcomes": {
+    "1000": [
+      "oval",
+      "round"
+    ],
+    "1001": [
+      "oval",
+      "diamond"
+    ],
+    "1002": [
+      "oval",
+      "square"
+    ],
+    "1010": [
+      "diamond",
+      "oval"
+    ],
+    "1011": [
+      "diamond",
+      "oval"
+    ],
+    "1012": [
+      "diamond",
+      "oval"
+    ],
+    "1020": [
+      "diamond",
+      "heart"
+    ],
+    "1021": [
+      "diamond"
+    ],
+    "1022": [
+      "diamond"
+    ],
+    "1100": [
+      "oval",
+      "round"
+    ],
+    "1101": [
+      "oval",
+      "square"
+    ],
+    "1102": [
+      "square",
+      "oval"
+    ],
+    "1110": [
+      "oval"
+    ],
+    "1111": [
+      "oval"
+    ],
+    "1112": [
+      "oval",
+      "diamond"
+    ],
+    "1120": [
+      "heart",
+      "diamond"
+    ],
+    "1121": [
+      "heart",
+      "diamond"
+    ],
+    "1122": [
+      "heart",
+      "diamond"
+    ],
+    "1200": [
+      "oval",
+      "round"
+    ],
+    "1201": [
+      "oval",
+      "square"
+    ],
+    "1202": [
+      "square",
+      "oval"
+    ],
+    "1210": [
+      "oval",
+      "heart"
+    ],
+    "1211": [
+      "oval",
+      "heart"
+    ],
+    "1212": [
+      "oval",
+      "heart"
+    ],
+    "1220": [
+      "heart"
+    ],
+    "1221": [
+      "heart"
+    ],
+    "1222": [
+      "heart"
+    ],
+    "2000": [
+      "oblong"
+    ],
+    "2001": [
+      "oblong"
+    ],
+    "2002": [
+      "oblong"
+    ],
+    "2010": [
+      "oblong"
+    ],
+    "2011": [
+      "oblong"
+    ],
+    "2012": [
+      "oblong",
+      "diamond"
+    ],
+    "2020": [
+      "diamond",
+      "oblong"
+    ],
+    "2021": [
+      "diamond",
+      "oblong"
+    ],
+    "2022": [
+      "diamond",
+      "oblong"
+    ],
+    "2100": [
+      "oblong"
+    ],
+    "2101": [
+      "oblong"
+    ],
+    "2102": [
+      "oblong"
+    ],
+    "2110": [
+      "oblong"
+    ],
+    "2111": [
+      "oblong"
+    ],
+    "2112": [
+      "oblong"
+    ],
+    "2120": [
+      "oblong",
+      "heart"
+    ],
+    "2121": [
+      "heart",
+      "oblong"
+    ],
+    "2122": [
+      "heart",
+      "oblong"
+    ],
+    "2200": [
+      "oblong"
+    ],
+    "2201": [
+      "oblong"
+    ],
+    "2202": [
+      "oblong"
+    ],
+    "2210": [
+      "oblong"
+    ],
+    "2211": [
+      "oblong"
+    ],
+    "2212": [
+      "oblong"
+    ],
+    "2220": [
+      "heart",
+      "oblong"
+    ],
+    "2221": [
+      "heart",
+      "oblong"
+    ],
+    "2222": [
+      "heart",
+      "oblong"
+    ],
+    "0000": [
+      "round"
+    ],
+    "0001": [
+      "round",
+      "square"
+    ],
+    "0002": [
+      "square",
+      "round"
+    ],
+    "0010": [
+      "round",
+      "diamond"
+    ],
+    "0011": [
+      "round",
+      "diamond"
+    ],
+    "0012": [
+      "square",
+      "diamond"
+    ],
+    "0020": [
+      "diamond",
+      "heart"
+    ],
+    "0021": [
+      "diamond",
+      "heart"
+    ],
+    "0022": [
+      "diamond",
+      "heart"
+    ],
+    "0100": [
+      "round"
+    ],
+    "0101": [
+      "round",
+      "square"
+    ],
+    "0102": [
+      "square",
+      "round"
+    ],
+    "0110": [
+      "round"
+    ],
+    "0111": [
+      "round",
+      "square"
+    ],
+    "0112": [
+      "square",
+      "round"
+    ],
+    "0120": [
+      "heart",
+      "diamond"
+    ],
+    "0121": [
+      "heart",
+      "diamond"
+    ],
+    "0122": [
+      "heart",
+      "diamond"
+    ],
+    "0200": [
+      "round",
+      "square"
+    ],
+    "0201": [
+      "square",
+      "round"
+    ],
+    "0202": [
+      "square"
+    ],
+    "0210": [
+      "round",
+      "square"
+    ],
+    "0211": [
+      "square",
+      "round"
+    ],
+    "0212": [
+      "square",
+      "round"
+    ],
+    "0220": [
+      "heart",
+      "oval"
+    ],
+    "0221": [
+      "heart"
+    ],
+    "0222": [
+      "heart"
+    ]
+  },
+  "styles": {
+    "oval": {
+      "shape": "oval",
+      "label": "Oval",
+      "description": "Balanced proportions with a slightly narrower forehead and jaw compared to cheekbones. Considered the most versatile face shape.",
+      "eyewear": {
+        "best": [
+          "Rectangular",
+          "Aviator",
+          "Cat-eye",
+          "Round"
+        ],
+        "avoid": [
+          "Oversized frames that swallow your balanced proportions"
+        ],
+        "why": "Balanced proportions carry almost any frame - pick for personality, keep the frame as wide as your face."
+      },
+      "hairstyles": {
+        "principle": "Preserve your natural balance - frame the face without stretching it longer or widening the sides.",
+        "women": [
+          {
+            "name": "Textured collarbone lob",
+            "why": "The lob lands at the collarbone, the one length that showcases an oval's balance without dragging it longer. Soft internal layers add the movement that keeps long hair from going flat and over-elongating the face."
+          },
+          {
+            "name": "Chin-to-jaw blunt bob",
+            "why": "Oval is one of the few shapes that can wear a blunt horizontal line at the jaw, because the jaw isn't wide and the face isn't round. The bob frames cleanly instead of adding width or shortening the face."
+          },
+          {
+            "name": "Curtain bangs or soft side-swept fringe",
+            "why": "Ovals often carry a slightly taller forehead, and a soft fringe is the one corrective move the shape actually benefits from. It shortens the forehead and frames the eyes without hiding the balanced bone structure."
+          },
+          {
+            "name": "Long layers with face-framing pieces and crown lift",
+            "why": "Long hair suits an oval, but only with shape. Layers and a little root volume at the crown stop the length from sliding into oblong territory, while face-framing pieces hold attention at the cheekbones."
+          }
+        ],
+        "men": [
+          {
+            "name": "Classic side part with a taper",
+            "why": "The default versatile cut. An oval supports a clean side part with no corrective shaping, so part placement and taper come down to preference and hair density rather than fixing a proportion."
+          },
+          {
+            "name": "Textured French crop",
+            "why": "The forward fringe shortens a taller forehead and the cropped sides stay tidy. An oval can wear the fringe as a style choice rather than a cover-up, since it doesn't need width or length added."
+          },
+          {
+            "name": "Moderate quiff or pompadour",
+            "why": "Height suits an oval, but keep it moderate. A sky-high pomp stacked on an already-balanced face can tip it toward long, so a controlled quiff adds presence while protecting the length-to-width ratio."
+          },
+          {
+            "name": "Buzz cut or crew cut",
+            "why": "Like the pixie, a buzz puts bone structure on full display. Oval is the shape best equipped to go this short, because there's no width or roundness for the cut to expose."
+          }
+        ],
+        "avoid": [
+          "Long, sleek, center-parted hair with no layers - the flattest, longest version of your hair drags an oval toward oblong.",
+          "Heavy volume at the sides with a flat crown - width without height rounds the face out and erases its natural length.",
+          "Dense front layers that curtain off the whole face - hiding the cheekbones and jaw wastes the balanced proportions that make an oval easy to style.",
+          "Over-correcting with cuts meant for other shapes - piling crown height onto an already-tall forehead, or chasing a longer look you don't need, manufactures the imbalance you started without.",
+          "One-length blunt cuts with zero movement - a stiff, helmet-like perimeter flattens the natural taper and can read heavier than the face actually is."
+        ]
+      },
+      "beards": {
+        "goal": "Maintain, don't correct. Balanced proportions mean nearly every style works - choose by growth pattern and maintenance appetite.",
+        "best": [
+          {
+            "name": "Classic full beard",
+            "why": "Oval faces can carry length and fullness without distorting proportions."
+          },
+          {
+            "name": "Stubble (any length)",
+            "why": "Effortless and proportion-neutral."
+          },
+          {
+            "name": "Short boxed beard",
+            "why": "Clean and professional, keeps the natural balance visible."
+          }
+        ],
+        "avoid": "Nothing is off-limits geometrically - just avoid extremes that create a new imbalance, like a very long ducktail on a shorter face."
+      }
+    },
+    "round": {
+      "shape": "round",
+      "label": "Round",
+      "description": "Face width and length are nearly equal, with full cheeks and a rounded jawline. Soft, youthful appearance.",
+      "eyewear": {
+        "best": [
+          "Rectangular",
+          "Angular wayfarers",
+          "Cat-eye"
+        ],
+        "avoid": [
+          "Round frames",
+          "Small circular lenses"
+        ],
+        "why": "Angular lines add the definition a round face softens away; round frames double the roundness."
+      },
+      "hairstyles": {
+        "principle": "Add vertical height and length, build in angles, and keep volume away from the cheeks.",
+        "women": [
+          {
+            "name": "Long layers falling past the collarbone",
+            "why": "The longest unbroken vertical lines you can get. Starting the layers below the cheekbone keeps weight off the mid-face and pulls the eye down past the jaw, lengthening a face that's as wide as it is tall."
+          },
+          {
+            "name": "Angled lob, longer in front (A-line)",
+            "why": "Unlike a blunt one-length bob, the front pieces are cut to fall past the jaw, drawing a slimming diagonal instead of a horizontal cheek line. It delivers a shorter cut without the width a chin-grazing bob adds."
+          },
+          {
+            "name": "Curtain bangs with a money-piece",
+            "why": "The center split opens a vertical window down the face and the framing pieces skim from cheekbone past the jaw - both lengthen. It's the round-face way to wear a fringe without the widening of a blunt straight-across cut."
+          },
+          {
+            "name": "Deep side part with swept crown volume",
+            "why": "The single easiest no-cut fix. An off-center part throws an asymmetric diagonal across the forehead, and lifted root height raises your length-to-width ratio instantly."
+          }
+        ],
+        "men": [
+          {
+            "name": "Pompadour or quiff with tapered sides",
+            "why": "Stacks height up top and strips bulk from the sides, turning a wide, round silhouette into a taller, narrower one. The forward-and-up sweep is pure vertical."
+          },
+          {
+            "name": "High skin fade with a textured crop",
+            "why": "The high fade carves a sharp line up the side of the head - instant angle - while the textured top adds the crown height a round head needs. Contrast does the slimming."
+          },
+          {
+            "name": "Hard side part or disconnected undercut",
+            "why": "The shaved or combed hard part is a literal straight vertical line that breaks the circle, and the disconnected sides keep volume well off the cheeks."
+          },
+          {
+            "name": "Faux hawk or spiky textured top",
+            "why": "Concentrates the volume in a central vertical strip and clears the sides, narrowing the face and adding height at the same time."
+          }
+        ],
+        "avoid": [
+          "A blunt chin-length bob - it parks a hard horizontal line at the widest part of your face, so the cut effectively doubles the roundness it sits on.",
+          "A sleek, flat center part on straight hair - the mirror symmetry draws a horizontal axis across the cheeks and the lack of crown lift removes your only source of length.",
+          "Straight-across blunt bangs - they cut off the forehead, compress the face's vertical length, and broaden the look in exactly the wrong direction for a round shape.",
+          "Big bouncy curls or round blow-outs at ear level - they balloon volume at the cheeks, the one zone a round face needs to keep narrow.",
+          "For men: uniform buzz cuts, Caesar fringes and bowl cuts with no top height, plus full round beards that pad the cheeks - all of them echo the circle instead of breaking it."
+        ]
+      },
+      "beards": {
+        "goal": "Add length, not width. The beard's job is to build a vertical line the face doesn't have.",
+        "best": [
+          {
+            "name": "Short boxed beard with length at the chin",
+            "why": "Extends the chin downward while the trimmed cheeks keep width in check."
+          },
+          {
+            "name": "Goatee / extended goatee",
+            "why": "Concentrates visual weight at the chin, lengthening the whole face."
+          },
+          {
+            "name": "Van Dyke",
+            "why": "The pointed chin emphasis is the strongest lengthening move short of a full ducktail."
+          }
+        ],
+        "avoid": "Full rounded beards and mutton chops - anything that adds bulk at the cheeks makes a round face rounder."
+      }
+    },
+    "square": {
+      "shape": "square",
+      "label": "Square",
+      "description": "Strong, angular jawline with forehead, cheekbones, and jaw of similar width. Projects strength and definition.",
+      "eyewear": {
+        "best": [
+          "Round",
+          "Oval",
+          "Rimless",
+          "Soft aviators"
+        ],
+        "avoid": [
+          "Boxy rectangular frames",
+          "Sharp angular corners"
+        ],
+        "why": "Curved frames soften a strong jaw and squared hairline; boxy frames repeat and exaggerate the angles."
+      },
+      "hairstyles": {
+        "principle": "Soften the angular jaw and broad forehead with curves and diagonals - add a little length, but never a second horizontal line or extra width at the jaw.",
+        "women": [
+          {
+            "name": "Soft waves starting below the chin",
+            "why": "Curved lines are the direct counter to an angular jaw, and starting the bend below the chin means the widest, heaviest part of the hair never lands on the widest, most angular part of your face."
+          },
+          {
+            "name": "Collarbone-length lob with face-framing layers",
+            "why": "Layers that graze and pass the jawline blur the sharp mandible corners instead of boxing them in, and a length just past the jaw breaks the line rather than stopping on it."
+          },
+          {
+            "name": "Side-swept or curtain bangs",
+            "why": "A diagonal sweep across the forehead breaks up the broad horizontal width and introduces an asymmetric line that offsets the square's natural symmetry."
+          },
+          {
+            "name": "Wispy, textured fringe",
+            "why": "Softens the hard forehead edge without the blunt horizontal weight that would mirror your jaw and double the boxy impression."
+          }
+        ],
+        "men": [
+          {
+            "name": "Textured crop with a soft forward fringe",
+            "why": "A little length and irregular movement up top breaks the broad forehead and avoids the boxy, geometric hairline that a tight cut creates."
+          },
+          {
+            "name": "Side part with a loose fringe",
+            "why": "The diagonal sweep softens the forehead corners while keeping the cut sharp and masculine - softness on top, definition at the jaw."
+          },
+          {
+            "name": "Medium scissor-cut top with height and texture",
+            "why": "Vertical lift and irregular movement offset the strong jaw and break the hard flat lines you'd get from a buzz cut or flat-top."
+          },
+          {
+            "name": "Tapered (not boxed) beard - shorter at the corners, fuller at the chin",
+            "why": "This is the source's rounded-beard move: it blurs the mandible angles and adds a touch of chin length, so you keep a defined jaw without squaring it off further."
+          }
+        ],
+        "avoid": [
+          "Blunt chin-length bobs that stop exactly at the jaw - they land the heaviest weight on your widest, most angular point and emphasise the corners.",
+          "Thick, straight-across bangs - they cut a second horizontal line parallel to your jaw, stacking two boxy edges and maximising the square impression.",
+          "Severe slicked-back styles and tight high ponytails - they bare the full forehead width and both jaw angles at the same time, with no softening anywhere.",
+          "One-length straight hair with a centre part - the mirror-symmetry and dead-straight sides echo the square's parallel lines instead of breaking them.",
+          "Boxy buzz cuts and flat-tops (men) or an over-straightened helmet (women) - hard, flat geometric edges double down on the angularity you want to soften."
+        ]
+      },
+      "beards": {
+        "goal": "Soften the corners. The jaw already provides structure; the beard should round it slightly, not sharpen it.",
+        "best": [
+          {
+            "name": "Rounded full beard, kept short",
+            "why": "Softens the jaw's angles without hiding the bone structure that's working for you."
+          },
+          {
+            "name": "Circle beard",
+            "why": "The curved outline counters the face's straight lines."
+          },
+          {
+            "name": "Light stubble",
+            "why": "Adds texture while leaving the strong jawline visible - the low-maintenance win for square faces."
+          }
+        ],
+        "avoid": "Sharp, squared-off beard lines and flat-bottomed full beards - they stack a second box on an already angular jaw."
+      }
+    },
+    "heart": {
+      "shape": "heart",
+      "label": "Heart",
+      "description": "Wider forehead and cheekbones that taper to a narrower chin. Often accompanied by a widow's peak.",
+      "eyewear": {
+        "best": [
+          "Bottom-heavy frames",
+          "Rimless",
+          "Light-colored round"
+        ],
+        "avoid": [
+          "Top-heavy frames",
+          "Decorated brow bars",
+          "Oversized cat-eye"
+        ],
+        "why": "A wider forehead wants visual weight at the bottom of the frame, not more at the top."
+      },
+      "hairstyles": {
+        "principle": "Add fullness at the jaw and chin, soften the forehead, and keep volume away from the crown.",
+        "women": [
+          {
+            "name": "Chin-length bob with outward-flicked ends",
+            "why": "Ending the cut right at the jaw and flicking the ends outward rather than tucking them under packs fullness into the narrowest part of a heart face, directly offsetting the wider forehead."
+          },
+          {
+            "name": "Collarbone lob with low layers",
+            "why": "A longer bob that grazes the collarbone keeps the weight low; layers that begin below the cheekbone add body around the jaw without flaring out the already-prominent mid-face."
+          },
+          {
+            "name": "Curtain bangs",
+            "why": "Curtain bangs split softly off a center or side part to cover the outer corners of a broad forehead and pull the eye down to the cheekbones and lips - the mid-face you actually want to feature."
+          },
+          {
+            "name": "Long side-swept fringe with a deep side part",
+            "why": "A heavy diagonal sweep breaks up forehead width and plays down a widow's peak, while the asymmetry adds the soft movement that a pointed chin benefits from."
+          }
+        ],
+        "men": [
+          {
+            "name": "Textured forward-swept crop (French crop)",
+            "why": "Bringing texture forward over the forehead shortens and softens a broad upper face, and the lack of crown height keeps the silhouette from getting more top-heavy."
+          },
+          {
+            "name": "Medium length with fullness left at the sides",
+            "why": "Leaving length around the ears and jaw builds width low on the face, padding out a narrow chin instead of tapering tight to it."
+          },
+          {
+            "name": "Stubble or a short, full beard",
+            "why": "A trimmed beard is the single biggest lever for a heart-faced man - it adds visual mass exactly where the face is narrowest, squaring off a pointed chin and balancing the wide forehead."
+          },
+          {
+            "name": "Side part with low-to-moderate volume",
+            "why": "A side part broken across the forehead cuts its apparent width; keeping the volume moderate rather than piled up means you add no extra height where the face is already widest."
+          }
+        ],
+        "avoid": [
+          "Short blunt bangs cut straight across the forehead - they reduce visible forehead but draw a hard horizontal line that makes the narrow chin look even more tapered by contrast.",
+          "Slicked-back styles, tight high buns, and severe topknots - pulling everything off the face bares the full width of the forehead, temples, and any widow's peak, the exact proportion you want to soften.",
+          "Volume and height at the crown - pompadours, spiky pixies, teased roots - because adding lift up top stacks width where the face is already widest and worsens the top-heavy balance.",
+          "Face-framing layers that begin at or above the cheekbone - they flare width into the broad upper-mid face instead of adding it lower down where a heart shape needs it.",
+          "Long, wispy, heavily thinned ends with no weight - they point down toward and exaggerate a narrow or pointed chin instead of filling it out."
+        ]
+      },
+      "beards": {
+        "goal": "Build up the lower third. A wider forehead tapering to a narrow chin wants visual weight at the jaw.",
+        "best": [
+          {
+            "name": "Full beard with fuller cheeks",
+            "why": "Adds the jaw width the face lacks, balancing the forehead."
+          },
+          {
+            "name": "Garibaldi (rounded, fuller)",
+            "why": "Maximum lower-face volume - the strongest counterweight to a wide forehead."
+          },
+          {
+            "name": "Chin strap into light beard",
+            "why": "Defines and widens the jawline with less maintenance than a full beard."
+          }
+        ],
+        "avoid": "Thin goatees and pointed chin styles - they narrow the chin further and exaggerate the taper."
+      }
+    },
+    "diamond": {
+      "shape": "diamond",
+      "label": "Diamond",
+      "description": "Narrow forehead and jawline with the widest point at the cheekbones. Angular and distinctive.",
+      "eyewear": {
+        "best": [
+          "Cat-eye",
+          "Oval",
+          "Browline frames"
+        ],
+        "avoid": [
+          "Narrow frames that pinch at the cheekbones"
+        ],
+        "why": "Frames with a strong brow line balance prominent cheekbones and a narrower forehead and chin."
+      },
+      "hairstyles": {
+        "principle": "Add width at the narrow forehead and chin while keeping volume off the cheekbones - a diamond's balancing act works on two fronts, not one.",
+        "women": [
+          {
+            "name": "Chin-length bob with curtain or side-swept bangs",
+            "why": "Does the diamond's two-front job in one cut: the bangs add breadth across the narrow forehead while the chin-length ends build width at the jaw, so the cheekbones stop being the only wide point."
+          },
+          {
+            "name": "Collarbone lob with face-framing layers that start below the cheekbone",
+            "why": "Keeping the shortest face-framing pieces below ear level drops the soft volume onto the jaw instead of the cheek - exactly where a diamond is narrowest - for a longer option that still balances the mid-face."
+          },
+          {
+            "name": "Textured pixie with crown and temple volume",
+            "why": "Piecey volume lifted at the crown and pushed out at the temples broadens the narrow upper face, while short sides keep bulk off the cheekbone. Style it textured and forward, never slicked flat."
+          },
+          {
+            "name": "Soft curtain bangs added to any length",
+            "why": "Bangs are a diamond's highest-leverage move: a wide, soft fringe fills the recessed temples and narrow forehead. Unlike a heart face, you want them broad and framing - not covering and reducing."
+          }
+        ],
+        "men": [
+          {
+            "name": "Textured French crop with a forward fringe",
+            "why": "A textured, forward fringe adds visual width to the narrow forehead and breaks the angular top of the diamond, while the cropped sides keep the cheekbone slim."
+          },
+          {
+            "name": "Full or boxed beard",
+            "why": "The single most effective lever for a diamond: a squared, slightly fuller beard adds breadth and squares off the narrow, pointed chin, filling the bottom of the diamond so the face reads more balanced."
+          },
+          {
+            "name": "Side-swept textured quiff, moderate height",
+            "why": "Builds the upper face with width and a little lift, drawing the eye up to a broader forehead rather than the cheekbones. Keep it textured and swept forward, not a slicked, fully exposed pompadour."
+          },
+          {
+            "name": "Mid-length textured crop with a low taper",
+            "why": "A lower taper preserves some width at the temple and jaw where a diamond is narrow; a very high, tight skin fade strips that side width and leaves the cheekbone reading as the only wide point."
+          }
+        ],
+        "avoid": [
+          "Slicked-back ponytails and tight, scraped-back buns - they fully expose the narrow forehead and pointed chin, pushing the diamond angularity to its maximum.",
+          "Center parts on flat, sleek lengths - a center part visually narrows the already-narrow forehead, and the unbroken sheet of hair clings to and emphasizes the cheekbone.",
+          "Volume concentrated at the cheekbones - big mid-length curls, teased ear-level fullness, or bobs styled to flare at the cheek all pile width onto the one spot that's already widest.",
+          "A bare forehead with no fringe or face-framing pieces - leaving the narrow forehead and temples uncovered throws away a diamond's biggest balancing lever."
+        ]
+      },
+      "beards": {
+        "goal": "Fill the jaw and soften the cheekbone peak. Narrow chin + wide cheekbones want lower-face fullness.",
+        "best": [
+          {
+            "name": "Full beard, fuller at the jaw",
+            "why": "Widens the narrow lower third so the cheekbones stop being the face's widest point."
+          },
+          {
+            "name": "Chin curtain",
+            "why": "Traces and thickens the jawline specifically."
+          },
+          {
+            "name": "Balbo",
+            "why": "Adds structured chin coverage while keeping the look deliberate."
+          }
+        ],
+        "avoid": "High, sharp cheek lines on a trimmed beard - they point straight at the cheekbones you're trying to de-emphasize."
+      }
+    },
+    "oblong": {
+      "shape": "oblong",
+      "label": "Oblong",
+      "description": "Face is noticeably longer than it is wide, with a long straight cheek line. Forehead, cheekbones, and jaw are of similar width.",
+      "eyewear": {
+        "best": [
+          "Tall/deep lenses",
+          "Oversized round",
+          "Decorated temples"
+        ],
+        "avoid": [
+          "Narrow shallow lenses",
+          "Small rectangular frames"
+        ],
+        "why": "Deep lenses and detail at the temples visually shorten a longer face; shallow frames stretch it further."
+      },
+      "hairstyles": {
+        "principle": "Shorten the face's length and add width at the sides: cover the forehead, break the vertical line at the jaw, and keep height off the crown.",
+        "women": [
+          {
+            "name": "Collarbone lob with blunt ends",
+            "why": "Ends the hair right at the collarbone and squares it off, so weight and width gather at the lower face instead of trailing down to lengthen it."
+          },
+          {
+            "name": "Curtain bangs",
+            "why": "Cover the upper forehead and sweep out toward the cheekbones - knocking down the face's most lengthening feature while adding soft width exactly where an oblong face is narrowest."
+          },
+          {
+            "name": "Chin-length bob with an inward bend",
+            "why": "Cuts the vertical line dead at the jaw and curves the ends in toward the chin, drawing a horizontal frame that makes the face read shorter and fuller."
+          },
+          {
+            "name": "Soft waves at cheek level",
+            "why": "Waves that crest beside the cheekbones build the lateral volume an oblong face lacks, balancing the length with width through the middle third."
+          }
+        ],
+        "men": [
+          {
+            "name": "Crew cut with a low fade",
+            "why": "Keeps the top short so it adds no height, while a low - not high - fade leaves the sides fuller, preserving the width an oblong face is short on rather than stripping it away."
+          },
+          {
+            "name": "Textured French crop with a fringe",
+            "why": "The forward-falling fringe covers part of the forehead - the longest stretch of an oblong face - while the textured sides stay full instead of tapering to nothing."
+          },
+          {
+            "name": "Caesar cut",
+            "why": "A short, forward-combed fringe shortens the forehead and keeps the whole shape low and horizontal, with no added height to draw the face out longer."
+          },
+          {
+            "name": "Side part with moderate volume",
+            "why": "A side part adds an asymmetric diagonal that breaks the uniform vertical lines - as long as the volume stays moderate; a towering quiff or pompadour would undo the effect."
+          }
+        ],
+        "avoid": [
+          "Long, poker-straight hair with a center part - it draws one unbroken vertical line down the face and maximizes the very length you're trying to shorten.",
+          "Height on the crown: top knots, high buns, pompadours, and quiffs all stretch the face taller. Oblong is the rare shape where crown lift works against you.",
+          "Slicked-back styles that fully expose the forehead - they bare the longest, most elongating part of an oblong face.",
+          "Sleek, flat, volume-free cuts - with no lateral width, they leave the face looking even narrower and longer.",
+          "Very long, one-length hair past the bust - it pulls the eye downward and adds visual length below the chin."
+        ]
+      },
+      "beards": {
+        "goal": "Add width, never length. A longer face wants fullness at the sides and a flat bottom, not a pointed extension.",
+        "best": [
+          {
+            "name": "Full beard with fuller sides, trimmed flat at the chin",
+            "why": "Widens the face while the flat bottom refuses to add length."
+          },
+          {
+            "name": "Mutton chops / heavy sideburns",
+            "why": "Pure side-volume - the inverse of what a round face needs."
+          },
+          {
+            "name": "Horseshoe or wide mustache styles",
+            "why": "Adds a horizontal line that visually shortens the face."
+          }
+        ],
+        "avoid": "Ducktails, long goatees, and any chin-length emphasis - they stretch an already long face."
+      }
+    }
+  }
+}
